@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semana Cultural XV</title>
+  <style>
+    :root { --verde:#075b20; --amarillo:#eab400; --crema:#fffbed; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; display:grid; place-items:center;
+      font-family:Arial, Helvetica, sans-serif; color:#123b1d;
+      background:linear-gradient(135deg, #06491d, #e8b400 52%, #0a5b27);
+      padding:24px;
+    }
+    main {
+      width:min(680px, 100%); text-align:center; background:var(--crema);
+      border:8px solid var(--amarillo); border-radius:28px; padding:46px 30px;
+      box-shadow:0 18px 50px #001d0d99;
+    }
+    .edicion { margin:0; color:var(--verde); font-size:clamp(50px, 14vw, 92px); font-weight:900; letter-spacing:-4px; }
+    h1 { margin:0; font-size:clamp(28px, 6vw, 44px); color:var(--verde); }
+    p { font-size:18px; line-height:1.5; }
+    .fecha { font-weight:700; color:#574000; }
+    nav { display:grid; gap:16px; margin:32px auto 10px; max-width:470px; }
+    a {
+      display:block; border-radius:14px; padding:18px 20px; color:white;
+      background:var(--verde); font-size:20px; font-weight:700; text-decoration:none;
+      box-shadow:0 4px 0 #003d14; transition:transform .15s, background .15s;
+    }
+    a:hover, a:focus { background:#087a2b; transform:translateY(-2px); }
+    a:last-child { background:#b78300; box-shadow:0 4px 0 #745400; }
+    a:last-child:hover, a:last-child:focus { background:#d39a00; }
+    small { display:block; margin-top:30px; color:#555; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="edicion">XV</p>
+    <h1>Semana Cultural</h1>
+    <p>Institución Educativa Técnica Ambaló</p>
+    <p class="fecha">9, 10 y 11 de septiembre<br>Sede Principal Miraflores, Silvia – Cauca</p>
+    <nav aria-label="Documentos de la invitación">
+      <a href="FORMATO%20INVITACION..pdf" target="_blank">Abrir invitación en PDF</a>
+      <a href="FINAL%20INVITACION%201.0.png" target="_blank">Ver afiche de la Semana Cultural</a>
+    </nav>
+    <small>Esta página funciona sin Internet cuando se descargan juntos estos archivos.</small>
+  </main>
+</body>
+</html>
