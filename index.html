@@ -3,21 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Semana Cultural XVI</title>
+  <title>XVI Semana Cultural</title>
   <style>
-    :root { --verde:#075b20; --amarillo:#eab400; --crema:#fffbed; }
+    :root { --verde:#075b20; --verde-oscuro:#043a15; --amarillo:#e9b400; --crema:#fffbed; }
     * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; display:grid; place-items:center; font-family:Arial,Helvetica,sans-serif; color:#123b1d; background:linear-gradient(135deg,#06491d,#e8b400 52%,#0a5b27); padding:24px; }
-    main { width:min(720px,100%); text-align:center; background:var(--crema); border:8px solid var(--amarillo); border-radius:28px; padding:42px 30px; box-shadow:0 18px 50px #001d0d99; }
-    .edicion { margin:0; color:var(--verde); font-size:clamp(50px,14vw,92px); font-weight:900; letter-spacing:-4px; }
-    h1 { margin:0; font-size:clamp(28px,6vw,44px); color:var(--verde); }
-    p { font-size:18px; line-height:1.5; }
-    .fecha { font-weight:700; color:#574000; }
-    img { display:block; width:min(390px,100%); margin:25px auto; border-radius:14px; box-shadow:0 5px 18px #163a1b66; }
-    nav { display:grid; gap:16px; margin:28px auto 8px; max-width:470px; }
-    a { display:block; border-radius:14px; padding:18px 20px; color:#fff; background:var(--verde); font-size:20px; font-weight:700; text-decoration:none; box-shadow:0 4px 0 #003d14; }
-    a:hover,a:focus { background:#087a2b; transform:translateY(-2px); }
-    a:last-child { background:#b78300; box-shadow:0 4px 0 #745400; }
+    body { margin:0; min-height:100vh; padding:24px; display:grid; place-items:center; font-family:Arial,Helvetica,sans-serif; color:#123b1d; background:linear-gradient(135deg,#043f19,#e6ad00 50%,#075222); }
+    main { width:min(760px,100%); padding:40px 30px; text-align:center; border:8px solid var(--amarillo); border-radius:28px; background:var(--crema); box-shadow:0 18px 50px #001d0d99; }
+    .edicion { margin:0; color:var(--verde); font-size:clamp(52px,14vw,96px); font-weight:900; letter-spacing:-4px; line-height:.9; }
+    h1 { margin:10px 0 6px; font-size:clamp(27px,6vw,43px); color:var(--verde); }
+    p { font-size:18px; line-height:1.45; }
+    .fecha { margin:10px 0 30px; color:#574000; font-weight:700; }
+    nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    a { min-height:112px; display:flex; align-items:center; justify-content:center; padding:18px; border-radius:16px; color:#fff; background:var(--verde); box-shadow:0 4px 0 var(--verde-oscuro); font-size:19px; font-weight:700; text-decoration:none; line-height:1.2; }
+    a:nth-child(even) { background:#b78300; box-shadow:0 4px 0 #745400; }
+    a:hover,a:focus { transform:translateY(-2px); filter:brightness(1.08); }
+    small { display:block; margin-top:28px; color:#555; }
+    @media (max-width:560px) { main { padding:34px 20px; } nav { grid-template-columns:1fr; } }
   </style>
 </head>
 <body>
@@ -25,12 +26,14 @@
     <p class="edicion">XVI</p>
     <h1>Semana Cultural</h1>
     <p>Instituci&oacute;n Educativa T&eacute;cnica Ambal&oacute;</p>
-    <p class="fecha">9, 10 y 11 de septiembre<br>Sede Principal Miraflores, Silvia &ndash; Cauca</p>
-    <img src="FINAL%20INVITACION%201.0.png" alt="Afiche de la XV Semana Cultural">
-    <nav aria-label="Documentos de la invitaci&oacute;n">
-      <a href="INVITACION%20FINAL%201.0.pdf" target="_blank">Abrir invitaci&oacute;n en PDF</a>
-      <a href="FINAL%20INVITACION%201.0.png" target="_blank">Ver afiche completo</a>
+    <p class="fecha">9, 10 y 11 de septiembre de 2026<br>Sede Principal Miraflores, Silvia &ndash; Cauca</p>
+    <nav aria-label="Documentos de la Semana Cultural">
+      <a href="INVITACION%20FINAL%201.0.pdf" target="_blank">Invitaci&oacute;n formal</a>
+      <a href="FORMATO%20INVITACION%20FINAL.png" target="_blank">Flayer de Semana Cultural</a>
+      <a href="programacion%20final.png" target="_blank">Programaci&oacute;n d&iacute;as de Semana Cultural</a>
+      <a href="FINAL%20DEPORTE.png" target="_blank">Programaci&oacute;n de deporte</a>
     </nav>
+    <small>Seleccione un bot&oacute;n para abrir el documento.</small>
   </main>
 </body>
 </html>
